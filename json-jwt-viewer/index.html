@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy: JSON &amp; JWT Viewer</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#e8ecf0);--soft:light-dark(#4a5560,#a6b0ba);--line:light-dark(#dde2e7,#2a323a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:56px 20px 72px}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.1;margin:0 0 10px}
+.meta{color:var(--soft);margin:0 0 36px;padding-bottom:24px;border-bottom:1px solid var(--line)}
+h2{font-size:21px;margin:36px 0 8px}
+code{font-size:.92em;overflow-wrap:anywhere}
+ul{padding-left:1.2em}li{margin:6px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy policy: JSON &amp; JWT Viewer</h1>
+<p class="meta">Publisher: Semindra Labs. Last updated: 21 December 2026.</p>
+
+<p>JSON &amp; JWT Viewer works entirely on your device.</p>
+
+<h2>What is stored</h2>
+<ul>
+<li><strong>Preferences</strong>: your chosen indent, default view (tree or raw) and theme. These are saved with <code>chrome.storage.sync</code>, so Chrome may sync them between your own signed-in browsers.</li>
+<li><strong>Context-menu hand-off</strong>: when you choose “View in JSON &amp; JWT Viewer” on selected text, that text is placed in <code>chrome.storage.session</code> (held in memory, never written to disk) so the new viewer tab can load it. The viewer deletes it as soon as it has read it.</li>
+</ul>
+<p>Text you paste or type into the viewer is never stored. This includes both inputs (Left and Right) of Compare mode. It stays in the open page and is gone when you close it. Opening the full-page viewer from the popup passes only the mode (View or Compare) in the address, never your input.</p>
+
+<h2>What leaves your device</h2>
+<p>Nothing. The extension makes no network requests, includes no analytics or telemetry and loads no remote code, fonts or images. Its Content Security Policy blocks all network connections from its pages. It has no access to the websites you visit.</p>
+
+<h2>Third parties</h2>
+<p>No data is sold, shared or transferred to anyone.</p>
+
+<h2>Contact</h2>
+<p>Semindra Labs, via the support link on the Chrome Web Store listing.</p>
+</main>
+</body>
+</html>
